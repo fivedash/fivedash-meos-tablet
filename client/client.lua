@@ -33,7 +33,7 @@ function ToggleTablet()
         SendNUIMessage({
             type = "ui",
             status = true,
-            url = Config.DashboardURL -- <--- De URL uit config.lua
+            url = Config.DashboardURL .. "?platform=meos" -- <--- De URL uit config.lua
         })
     else
         -- 2. SLUITEN
